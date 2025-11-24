@@ -2,3 +2,5 @@ all of the commands I have learned:
 
 git commit -m "some type of message"
 git add .
+git log
+git status
