@@ -4,3 +4,4 @@ git commit -m "some type of message"
 git add .
 git log
 git status
+git log --oneline --graph --all
