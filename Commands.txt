@@ -5,3 +5,4 @@ git add .
 git log
 git status
 git log --oneline --graph --all
+.ignore.text folder/   filename 
